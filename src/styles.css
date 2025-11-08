@@ -1,0 +1,13 @@
+
+:root{--bg:#0f172a;--card:#0b1220;--accent:#ff6b6b;--muted:#94a3b8}
+body{margin:0;font-family:Inter,system-ui,Arial;background:linear-gradient(180deg,#07112a, #0f172a);color:#e6eef8}
+.container{max-width:1000px;margin:30px auto;padding:20px}
+.header{display:flex;align-items:center;gap:12px}
+.logo{background:var(--accent);width:56px;height:56px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:bold;color:white}
+.card{background:rgba(255,255,255,0.03);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.6);}
+.btn{background:var(--accent);color:white;padding:8px 12px;border-radius:8px;border:none;cursor:pointer}
+.small{font-size:0.9rem;color:var(--muted)}
+.question{margin:12px 0;padding:12px;border-radius:10px;background:rgba(255,255,255,0.02);}
+.choice{display:block;padding:10px;margin:6px 0;border-radius:8px;border:1px solid rgba(255,255,255,0.04);cursor:pointer}
+.choice.correct{border-color:rgba(34,197,94,0.9);background:rgba(34,197,94,0.06)}
+.choice.wrong{border-color:rgba(239,68,68,0.9);background:rgba(239,68,68,0.06)}
